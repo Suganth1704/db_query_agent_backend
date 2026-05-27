@@ -1,0 +1,23 @@
+# API
+fastapi
+fastapi[standard]
+uvicorn
+
+# Mango db
+pymongo
+langchain_mongodb
+
+# load .env
+python-dotenv
+
+# general libs
+langchain
+langgraph
+langchain-core
+langchain-community
+
+# LLM Groq
+langchain-groq
+
+# validation
+pydantic
